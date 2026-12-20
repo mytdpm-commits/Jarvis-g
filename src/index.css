@@ -1,0 +1,87 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --ultron-bg: #FFFFFF;
+  --ultron-fg: #000000;
+  --ultron-muted: #808080;
+  --ultron-divider: #D9D9D9;
+  color-scheme: light;
+}
+
+.dark {
+  --ultron-bg: #000000;
+  --ultron-fg: #FFFFFF;
+  --ultron-muted: #808080;
+  --ultron-divider: #262626;
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--ultron-bg);
+  color: var(--ultron-fg);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  font-weight: 300;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow: hidden;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.ultron-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  letter-spacing: 0.18em;
+  text-transform: lowercase;
+}
+
+.ultron-fade-in {
+  animation: ultronFadeIn 220ms ease-out forwards;
+}
+
+@keyframes ultronFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.ultron-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 1px;
+  background: var(--ultron-divider);
+  outline: none;
+}
+
+.ultron-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 9999px;
+  background: var(--ultron-fg);
+  cursor: pointer;
+}
+
+.ultron-slider::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border: none;
+  border-radius: 9999px;
+  background: var(--ultron-fg);
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ultron-fade-in {
+    animation-duration: 1ms;
+  }
+}

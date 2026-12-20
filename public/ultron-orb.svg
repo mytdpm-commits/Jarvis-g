@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+  <rect width="108" height="108" fill="#000000"/>
+  <!-- Center dot -->
+  <circle cx="54.0" cy="54.0" r="2.4" fill="#FFFFFF"/>
+  <!-- Inner perspective ring (r=7, 6 dots) -->
+  <circle cx="61.0" cy="54.0" r="2.2" fill="#FFFFFF"/>
+  <circle cx="57.5" cy="60.1" r="2.2" fill="#FFFFFF"/>
+  <circle cx="50.5" cy="60.1" r="2.2" fill="#FFFFFF"/>
+  <circle cx="47.0" cy="54.0" r="2.2" fill="#FFFFFF"/>
+  <circle cx="50.5" cy="47.9" r="2.2" fill="#FFFFFF"/>
+  <circle cx="57.5" cy="47.9" r="2.2" fill="#FFFFFF"/>
+  <!-- Mid-inner perspective ring (r=14, 12 dots) -->
+  <circle cx="68.0" cy="54.0" r="2.0" fill="#FFFFFF"/>
+  <circle cx="66.1" cy="61.0" r="2.0" fill="#FFFFFF"/>
+  <circle cx="61.0" cy="66.1" r="2.0" fill="#FFFFFF"/>
+  <circle cx="54.0" cy="68.0" r="2.0" fill="#FFFFFF"/>
+  <circle cx="47.0" cy="66.1" r="2.0" fill="#FFFFFF"/>
+  <circle cx="41.9" cy="61.0" r="2.0" fill="#FFFFFF"/>
+  <circle cx="40.0" cy="54.0" r="2.0" fill="#FFFFFF"/>
+  <circle cx="41.9" cy="47.0" r="2.0" fill="#FFFFFF"/>
+  <circle cx="47.0" cy="41.9" r="2.0" fill="#FFFFFF"/>
+  <circle cx="54.0" cy="40.0" r="2.0" fill="#FFFFFF"/>
+  <circle cx="61.0" cy="41.9" r="2.0" fill="#FFFFFF"/>
+  <circle cx="66.1" cy="47.0" r="2.0" fill="#FFFFFF"/>
+  <!-- Mid-outer perspective ring (r=20.5, 16 dots) -->
+  <circle cx="74.5" cy="54.0" r="1.5" fill="#B8B8B8"/>
+  <circle cx="72.9" cy="61.8" r="1.5" fill="#B8B8B8"/>
+  <circle cx="68.5" cy="68.5" r="1.5" fill="#B8B8B8"/>
+  <circle cx="61.8" cy="72.9" r="1.5" fill="#B8B8B8"/>
+  <circle cx="54.0" cy="74.5" r="1.5" fill="#B8B8B8"/>
+  <circle cx="46.2" cy="72.9" r="1.5" fill="#B8B8B8"/>
+  <circle cx="39.5" cy="68.5" r="1.5" fill="#B8B8B8"/>
+  <circle cx="35.1" cy="61.8" r="1.5" fill="#B8B8B8"/>
+  <circle cx="33.5" cy="54.0" r="1.5" fill="#B8B8B8"/>
+  <circle cx="35.1" cy="46.2" r="1.5" fill="#B8B8B8"/>
+  <circle cx="39.5" cy="39.5" r="1.5" fill="#B8B8B8"/>
+  <circle cx="46.2" cy="35.1" r="1.5" fill="#B8B8B8"/>
+  <circle cx="54.0" cy="33.5" r="1.5" fill="#B8B8B8"/>
+  <circle cx="61.8" cy="35.1" r="1.5" fill="#B8B8B8"/>
+  <circle cx="68.5" cy="39.5" r="1.5" fill="#B8B8B8"/>
+  <circle cx="72.9" cy="46.2" r="1.5" fill="#B8B8B8"/>
+  <!-- Outer rim perspective ring (r=26.5, 24 dots, inside 24..84 safe zone) -->
+  <circle cx="80.5" cy="54.0" r="1.1" fill="#808080"/>
+  <circle cx="79.6" cy="60.9" r="1.1" fill="#808080"/>
+  <circle cx="77.0" cy="67.3" r="1.1" fill="#808080"/>
+  <circle cx="72.7" cy="72.7" r="1.1" fill="#808080"/>
+  <circle cx="67.3" cy="77.0" r="1.1" fill="#808080"/>
+  <circle cx="60.9" cy="79.6" r="1.1" fill="#808080"/>
+  <circle cx="54.0" cy="80.5" r="1.1" fill="#808080"/>
+  <circle cx="47.1" cy="79.6" r="1.1" fill="#808080"/>
+  <circle cx="40.7" cy="77.0" r="1.1" fill="#808080"/>
+  <circle cx="35.3" cy="72.7" r="1.1" fill="#808080"/>
+  <circle cx="31.0" cy="67.3" r="1.1" fill="#808080"/>
+  <circle cx="28.4" cy="60.9" r="1.1" fill="#808080"/>
+  <circle cx="27.5" cy="54.0" r="1.1" fill="#808080"/>
+  <circle cx="28.4" cy="47.1" r="1.1" fill="#808080"/>
+  <circle cx="31.0" cy="40.7" r="1.1" fill="#808080"/>
+  <circle cx="35.3" cy="35.3" r="1.1" fill="#808080"/>
+  <circle cx="40.7" cy="31.0" r="1.1" fill="#808080"/>
+  <circle cx="47.1" cy="28.4" r="1.1" fill="#808080"/>
+  <circle cx="54.0" cy="27.5" r="1.1" fill="#808080"/>
+  <circle cx="60.9" cy="28.4" r="1.1" fill="#808080"/>
+  <circle cx="67.3" cy="31.0" r="1.1" fill="#808080"/>
+  <circle cx="72.7" cy="35.3" r="1.1" fill="#808080"/>
+  <circle cx="77.0" cy="40.7" r="1.1" fill="#808080"/>
+  <circle cx="79.6" cy="47.1" r="1.1" fill="#808080"/>
+</svg>

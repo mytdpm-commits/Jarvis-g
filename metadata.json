@@ -1,0 +1,10 @@
+{
+  "name": "Remix Ultron",
+  "description": "Minimalist monochrome voice assistant with a 3D Fibonacci dot-sphere orb and ultra-low-latency live voice conversation.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
